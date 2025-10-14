@@ -1,38 +1,57 @@
 # Firefly Energy Bot System
 
-<div align="center">
-  
-  **AI-Powered Battery Technology Platform**
-  
-  Revolutionary chatbot and automation system for Firefly Energy's OASIS Microcell Carbon Foam battery technology.
+**AI-Powered Battery Technology Platform - Design Prototype**
 
-  [![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-  [![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)](https://reactjs.org/)
-  [![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat&logo=node.js&logoColor=white)](https://nodejs.org/)
-  [![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)](https://openai.com/)
+Revolutionary chatbot and automation system for Firefly Energy's OASIS Microcell Carbon Foam battery technology.
 
-</div>
+[![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)](https://reactjs.org/)
+[![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat&logo=node.js&logoColor=white)](https://nodejs.org/)
 
 ---
 
-## 🚀 Features
+## Project Status
 
-### Core Functionality
-- **🤖 AI Chat Assistant** - OpenAI-powered chatbot answering product questions, specifications, and technical comparisons
-- **💰 Interactive Pricing Calculator** - Real-time pricing calculations based on order quantity with automatic discount tiers
-- **🔍 Product Recommendation Engine** - AI-driven battery recommendations for Marine, RV, Trucking, and Solar applications
-- **📊 Technology Comparison** - Side-by-side performance metrics (Firefly MCF vs VRLA AGM vs Lithium)
-- **🌓 Dark Mode Support** - Full theme toggle with system preference detection
-- **📱 Responsive Design** - Optimized for mobile, tablet, and desktop
+**Current Phase: MVP Design Prototype**
 
-### Future Automation (Phase 2)
-- ⏰ Daily/weekly distributor performance reports via email
-- 📧 Automated follow-up sequences for potential distributors  
-- 📰 Weekly product update notifications to distributor network
+This is a fully functional frontend prototype with simulated backend interactions. The UI/UX is production-ready and demonstrates all planned features. Backend integration with OpenAI and database is planned for Phase 2.
+
+**What's Implemented:**
+- Complete responsive UI with dark mode
+- Interactive chat widget (simulated responses)
+- Pricing calculator with real-time calculations
+- Product showcase and comparison tables
+- Application filtering and selection
+
+**What's Next (Backend Integration):**
+- OpenAI API integration for real chat responses
+- Database persistence for conversations and leads
+- Email automation for reports and follow-ups
+- Admin dashboard for analytics
 
 ---
 
-## 🛠️ Tech Stack
+## Features
+
+### Implemented Features (Frontend)
+- AI Chat Interface - Interactive widget with message handling (backend integration pending)
+- Interactive Pricing Calculator - Real-time calculations with discount tiers (1-49: 18%, 50-99: 22%, 100+: 25%)
+- Product Showcase - Cards for Marine, RV, Trucking, and Solar batteries with specs
+- Technology Comparison - Performance table comparing Firefly MCF vs VRLA AGM vs Lithium
+- Dark Mode Support - Theme toggle with localStorage persistence
+- Responsive Design - Mobile-first layout optimized for all screen sizes
+- Application Selector - Filter products by use case
+
+### Planned Features (Backend Integration)
+- OpenAI Chat Integration - Real AI responses trained on Firefly documentation
+- Database Persistence - PostgreSQL for conversations, leads, and analytics
+- Email Automation - Daily/weekly reports and distributor follow-ups
+- Admin Dashboard - Chat history viewer and performance tracking
+- WebSocket Support - Real-time updates and notifications
+
+---
+
+## Tech Stack
 
 ### Frontend
 - **React 18** with TypeScript
@@ -42,11 +61,11 @@
 - **Wouter** for lightweight routing
 - **TanStack Query** for server state management
 
-### Backend
+### Backend (Ready for Integration)
 - **Express.js** server
-- **OpenAI API** for AI chat capabilities
-- **In-memory storage** (scalable to PostgreSQL)
-- **WebSocket support** (via ws library)
+- **OpenAI API** (configured, integration pending)
+- **In-memory storage** (ready for PostgreSQL migration)
+- **Session management** with express-session
 
 ### Design
 - **Material Design 3** principles
@@ -56,14 +75,14 @@
 
 ---
 
-## 📋 Prerequisites
+## Prerequisites
 
 - **Node.js** 20.x or higher
-- **OpenAI API Key** ([Get one here](https://platform.openai.com/api-keys))
+- **OpenAI API Key** (required for backend integration - [Get one here](https://platform.openai.com/api-keys))
 
 ---
 
-## 🔧 Installation
+## Installation
 
 ### 1. Clone the Repository
 ```bash
@@ -92,7 +111,7 @@ The application will be available at `http://localhost:5000`
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 firefly-energy-bot/
@@ -114,7 +133,7 @@ firefly-energy-bot/
 
 ---
 
-## 🎨 Design System
+## Design System
 
 The application follows a **Material Design 3** approach optimized for B2B applications:
 
@@ -128,25 +147,29 @@ See `design_guidelines.md` for complete design specifications.
 
 ---
 
-## 🔌 API Integration
+## API Integration (Planned)
 
-### Chat Endpoint (Coming Soon)
+The following endpoints are planned for backend implementation:
+
+### Chat Endpoint
 ```typescript
 POST /api/chat
 Body: { message: string, context?: object }
 Response: { reply: string, suggestions?: string[] }
 ```
 
-### Pricing Calculator
+### Pricing Endpoint
 ```typescript
 POST /api/pricing
 Body: { quantity: number, application: string }
 Response: { msrp, discount, finalPrice, margins }
 ```
 
+Currently, the frontend uses simulated data for demonstration purposes.
+
 ---
 
-## 🚢 Deployment
+## Deployment
 
 ### Deploy to Replit
 1. Fork this repository
@@ -168,7 +191,7 @@ npm start
 
 ---
 
-## 📊 Firefly Energy Data
+## Firefly Energy Data
 
 ### Product Portfolio
 - **Marine Batteries** - Superior vibration resistance for boats & yachts
@@ -189,7 +212,7 @@ npm start
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please follow these steps:
 
@@ -201,13 +224,13 @@ Contributions are welcome! Please follow these steps:
 
 ---
 
-## 📝 License
+## License
 
 This project is proprietary software owned by Firefly Energy.
 
 ---
 
-## 🆘 Support
+## Support
 
 For technical support or partnership inquiries:
 - **Email**: support@fireflyenergy.com
@@ -216,32 +239,26 @@ For technical support or partnership inquiries:
 
 ---
 
-## 🗺️ Roadmap
+## Development Roadmap
 
-### Phase 1: MVP (Current)
-- ✅ AI chat interface
-- ✅ Pricing calculator
-- ✅ Product showcase
-- ✅ Technology comparison
+### Phase 1: Design Prototype (COMPLETED)
+- Complete responsive UI/UX
+- Interactive components with simulated data
+- Dark mode and theme system
+- Product showcase and comparison tools
 
-### Phase 2: Automation
-- ⏳ Email reporting system
-- ⏳ Automated distributor follow-ups
-- ⏳ Weekly product updates
-- ⏳ Lead capture & CRM integration
+### Phase 2: Backend Integration (IN PROGRESS)
+- OpenAI API integration for real chat
+- PostgreSQL database setup
+- Email automation system
+- Lead capture and storage
 
-### Phase 3: Enterprise
-- ⏳ Admin dashboard
-- ⏳ Real-time inventory tracking
-- ⏳ Multi-language support
-- ⏳ Advanced analytics
+### Phase 3: Production Features (PLANNED)
+- Admin dashboard with analytics
+- Real-time inventory tracking
+- Distributor portal
+- Advanced reporting
 
 ---
 
-<div align="center">
-  
-  **Built with ⚡ by Firefly Energy**
-  
-  Revolutionizing Battery Technology Since 2000s
-  
-</div>
+**Built by Firefly Energy - Revolutionizing Battery Technology**

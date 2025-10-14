@@ -2,7 +2,7 @@
 
 Thank you for your interest in contributing to the Firefly Energy Bot System! This document provides guidelines for contributing to the project.
 
-## 🚀 Getting Started
+## Getting Started
 
 1. **Fork the repository** on GitHub
 2. **Clone your fork** locally:
@@ -20,7 +20,7 @@ Thank you for your interest in contributing to the Firefly Energy Bot System! Th
    npm run dev
    ```
 
-## 📋 Development Workflow
+## Development Workflow
 
 ### Branch Naming Convention
 - `feature/` - New features (e.g., `feature/admin-dashboard`)
@@ -57,7 +57,7 @@ docs(readme): update deployment instructions
 refactor(components): extract shared button logic
 ```
 
-## 🎨 Code Style Guidelines
+## Code Style Guidelines
 
 ### TypeScript/React
 - Use **functional components** with hooks
@@ -105,21 +105,24 @@ export default function MyComponent({ title, onAction }: MyComponentProps) {
 - **Types**: Define in component file or `shared/schema.ts`
 - **Utils**: `client/src/lib/utils.ts`
 
-## 🧪 Testing
+## Testing
 
-### Adding Tests (Planned)
-- Write **E2E tests** for user flows using Playwright
-- Test **critical paths**: chat interaction, pricing calculation
-- Include **accessibility tests** (keyboard navigation, screen readers)
+### Current Status
+Testing infrastructure is planned for Phase 2. The current prototype relies on manual testing through the UI.
 
-### Running Tests (When Available)
+### Planned Testing Strategy
+- E2E tests for user flows using Playwright
+- Critical paths: chat interaction, pricing calculation, theme switching
+- Accessibility tests (keyboard navigation, screen readers)
+
+### Future Test Commands
 ```bash
-npm test                 # Run all tests
-npm run test:e2e        # Run E2E tests
-npm run test:coverage   # Generate coverage report
+npm test                 # Run all tests (not yet implemented)
+npm run test:e2e        # Run E2E tests (not yet implemented)
+npm run test:coverage   # Generate coverage report (not yet implemented)
 ```
 
-## 📝 Pull Request Process
+## Pull Request Process
 
 1. **Update your fork**:
    ```bash
@@ -168,7 +171,7 @@ npm run test:coverage   # Generate coverage report
 - [ ] No eslint/TypeScript errors
 - [ ] Documentation updated if needed
 
-## 🐛 Reporting Bugs
+## Reporting Bugs
 
 When reporting bugs, please include:
 
@@ -182,7 +185,7 @@ When reporting bugs, please include:
    - OS version
 6. **Console errors** if any
 
-## 💡 Feature Requests
+## Feature Requests
 
 For feature requests, please:
 
@@ -191,7 +194,7 @@ For feature requests, please:
 3. **Explain the use case** and benefits
 4. **Provide examples** or mockups if possible
 
-## 🏗️ Architecture Decisions
+## Architecture Decisions
 
 When proposing architectural changes:
 
@@ -200,7 +203,7 @@ When proposing architectural changes:
 - Maintain backward compatibility when possible
 - Document breaking changes clearly
 
-## 📚 Resources
+## Resources
 
 - [React Documentation](https://react.dev)
 - [TypeScript Handbook](https://www.typescriptlang.org/docs/)
@@ -208,14 +211,14 @@ When proposing architectural changes:
 - [Shadcn UI](https://ui.shadcn.com)
 - [OpenAI API Docs](https://platform.openai.com/docs)
 
-## 🤝 Community Guidelines
+## Community Guidelines
 
 - Be respectful and inclusive
 - Provide constructive feedback
 - Help others learn and grow
 - Follow the [Code of Conduct](CODE_OF_CONDUCT.md)
 
-## 📞 Getting Help
+## Getting Help
 
 - **Questions?** Open a GitHub Discussion
 - **Bugs?** Create a GitHub Issue
@@ -223,4 +226,4 @@ When proposing architectural changes:
 
 ---
 
-Thank you for contributing to Firefly Energy! 🔋⚡
+Thank you for contributing to Firefly Energy!
